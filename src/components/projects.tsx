@@ -2,26 +2,19 @@ import { Briefcase, ExternalLink, Github } from "lucide-react";
 
 const projects = [
     {
-      title: "E-Commerce Platform",
-      description: "Full-stack marketplace with real-time inventory, payment processing, and admin dashboard",
-      tech: ["React", "Node.js", "MongoDB", "Stripe"],
+      title: "Profile Website",
+      description: "Responsive website used to showcase a Software Engineer's credentials and portfolio",
+      tech: ["React", "Tailwind-CSS", "Typescript"],
       demo: "#",
-      github: "#"
+      github: "https://github.com/ryanblaq/PersonalWebsite3"
     },
     {
-      title: "AI Task Manager",
-      description: "Smart productivity app with ML-powered task prioritization and natural language processing",
-      tech: ["Next.js", "Python", "TensorFlow", "PostgreSQL"],
-      demo: "#",
-      github: "#"
+      title: "Analytics Dashboard",
+      description: "Data visualization dashboard and invoicing system with CI/CD pipeline",
+      tech: ["Next.js", "Vercel", "Typescript", "React", "Postgres", "Tailwind-CSS"],
+      demo: "https://nextjs-dashboard-ryanblaquiere-livecoms-projects.vercel.app/",
+      github: "https://github.com/ryanblaq/nextjs-dashboard"
     },
-    {
-      title: "Real-time Analytics",
-      description: "Live data visualization platform with WebSocket connections and interactive charts",
-      tech: ["Vue.js", "D3.js", "Redis", "Docker"],
-      demo: "#",
-      github: "#"
-    }
   ];
 
 const Projects = () => (
@@ -33,7 +26,7 @@ const Projects = () => (
                 Featured Projects
               </span>
             </h2>
-            <p className="text-gray-400 text-lg">Showcasing my best work and side projects</p>
+            <p className="text-gray-400 text-lg">Showcasing my side projects</p>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
